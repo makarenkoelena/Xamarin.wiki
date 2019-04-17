@@ -1,4 +1,4 @@
-Welcome to the Xamarin wiki!
+
 {| {{table}}
 | align="center" style="background:#f0f0f0;"|''''''
 | align="center" style="background:#f0f0f0;"|''''''
